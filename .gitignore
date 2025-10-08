@@ -4,3 +4,6 @@ out/
 .env*
 .DS_Store
 .vercel
+
+# ignore env files
+.env*
